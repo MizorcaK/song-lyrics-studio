@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Audio & generated outputs
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.opus
+*.wma
+output/
+lyrics_output/
+slices_p1/
+slices_p2/
+slices_zoom/
+
+# Local models & checkpoints
+models/
+*.safetensors
+*.pth
+*.pt
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

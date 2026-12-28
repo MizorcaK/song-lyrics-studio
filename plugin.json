@@ -1,0 +1,14 @@
+{
+  "name": "song-lyrics-studio",
+  "displayName": "Song Lyrics Studio",
+  "version": "1.0.0",
+  "description": "End-to-end Japanese and English song lyric transcription, local GPU htdemucs vocal separation, multi-track slow-down acoustic proofreading, and bilingual .txt/.lrc delivery.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/MizorcaK/song-lyrics-studio",
+  "repository": "https://github.com/MizorcaK/song-lyrics-studio",
+  "suggestedPrompts": [
+    "帮我扒一下这首网易云歌曲的歌词并输出双语对照和 LRC",
+    "用多轨慢放精校这首歌存疑片段的歌词发音",
+    "对比复核这份第三方听写稿与本地分离人声的差异"
+  ]
+}
